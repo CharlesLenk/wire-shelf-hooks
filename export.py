@@ -1,4 +1,4 @@
-from scad_export.exportable import Folder, Model, export
+from scad_export import Folder, Model, export
 
 # Export a hook for multiple wire rod diameters in 0.5mm increments, starting at 4mm and ending at 7mm.
 files=Folder(
