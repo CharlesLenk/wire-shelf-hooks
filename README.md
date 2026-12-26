@@ -41,7 +41,7 @@ If you've already cloned the project, run this command in the project root to pu
 
 There are two options for exporting the models:
 
-1. Through the provided [SCAD Export](https://github.com/CharlesLenk/scad_export) script.
+1. Through the provided [SCAD Export](https://github.com/CharlesLenk/scad-export) script.
 2. Manually through the [OpenSCAD](https://openscad.org/) UI.
 
 Using a version of OpenSCAD with the Manifold rendering engine enabled is recommended. Manifold renders the models many
@@ -54,8 +54,10 @@ The `export.py` script depends on SCAD Export. To set up SCAD Export and run the
 
 ### 2. Exporting Manually
 
-1. Open `export map.scad` in OpenSCAD. This is the file that's used by the export script, and has a reference to the models in the project. For more advanced control over the model, or if no `export map.scad` exists in the project, the project `.scad` files can be used instead.
-2. Set `name` at the top of `export map.scad` to the model to export, for example `name = "example_model";`. The available names
-are listed in the `if/else` block in the same file.
+1. Open `export map.scad` in OpenSCAD. This is the file that's used by the export script, and has a reference to the
+models in the project. For more advanced control over the model, or if no `export map.scad` exists in the project, the
+project `.scad` files can be used instead.
+2. Set `name` at the top of `export map.scad` to the model to export, for example `name = "example_model";`. The
+available names are listed in the `if/else` block in the same file.
 3. If the file has other variables at the top, such as a size, set those to the values you want.
 4. Using OpenSCAD's menu options, render the model, then export it.
